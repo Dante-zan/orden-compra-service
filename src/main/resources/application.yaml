@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: orden-compra-service
+  security:
+    user:
+      name: admin
+      password: admin
+    
+server:
+  port: 8081
+
